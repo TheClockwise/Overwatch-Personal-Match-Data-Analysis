@@ -39,7 +39,7 @@ These findings describe personal match records. Broader conclusions would requir
 - [Dataset / 數據集](data/)
 - [Analysis workbook / 分析工作簿](analysis/)
 - [Project report / 項目報告](reports/)
-- [Dashboard / 儀表板](assets/dashboard.png)
+- [Dashboard / 儀表板](assets/)
 
 ## AI Assistance | AI 輔助
 
